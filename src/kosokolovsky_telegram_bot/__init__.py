@@ -1,6 +1,7 @@
-from .main import MyBot
+from .main import MyBot, IniDirectory
 
 
 __all__ = [
-    'MyBot'
+    'MyBot',
+    'IniDirectory',
 ]
